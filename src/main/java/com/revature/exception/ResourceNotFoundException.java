@@ -1,5 +1,7 @@
 package com.revature.exception;
 
-public class ResourceNotFound extends RuntimeException{
-    
+public class ResourceNotFoundException extends RuntimeException{
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
 }

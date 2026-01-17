@@ -1,2 +1,7 @@
-package com.revature.exception;public class DuplicateResourceException {
+package com.revature.exception;
+
+public class DuplicateResourceException extends RuntimeException{
+    public DuplicateResourceException(String message) {
+        super(message);
+    }
 }
